@@ -19,6 +19,12 @@
 - **Social commerce (Meta Shop)** — set up the Facebook/Instagram shop and product catalog so the range is shoppable directly from social.
 - **Marketplace distribution** — created and optimised the product listings to **sell and list across third-party e-commerce marketplaces**, keeping catalog, imagery, and pricing consistent with the brand store.
 
+## The range & storefront
+
+![SP Herba World range & categories](docs/catalog.jpg)
+
+Herbal teas, oils, hair & beauty care, gummies and wellness powders — 60+ products across Beauty Care, Hair Care and Health Care, each carrying a consistent label system that reads the same on the shelf, on the store, and as a marketplace thumbnail.
+
 ## Why it's one project, not four
 
 A product only sells when the *whole* chain is coherent — the label a customer sees on a marketplace thumbnail has to match the store, which has to match the social shop. Owning brand → store → social → marketplace meant one consistent catalog, imagery set, and price architecture across every channel a buyer might land on.
