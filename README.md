@@ -33,4 +33,4 @@ Brand designer + e-commerce builder — identity & label design, store build & m
 
 ---
 
-<sub>Brand & product imagery © SP Herba World. This case study is for portfolio purposes.</sub>
+<sub>Brand identity, store & multi-channel commerce by me.</sub>
